@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunset Relay</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="scene.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<div class="sun"></div>
+<canvas aria-label="Three-lane sunset highway"></canvas>
+<header>
+  <div><small>Score</small><b id="score">000000</b></div>
+  <div><small>Best</small><b id="best">0</b></div>
+  <div><small>Level</small><b id="level">1</b></div>
+  <button id="sound" aria-label="Toggle sound" aria-pressed="false">Sound off</button>
+  <button id="pause" aria-label="Pause" hidden>Ⅱ</button>
+</header>
+<main>
+  <h1>Sunset<br><em>Relay</em></h1>
+  <div class="menu">
+    <p id="result"></p>
+    <button id="play">Start run</button>
+    <p id="help">← → Steer &nbsp; · &nbsp; Space to jump &nbsp; · &nbsp; P to pause</p>
+  </div>
+</main>
+<div id="controls" hidden>
+  <button id="left" aria-label="Steer left">←</button>
+  <button id="right" aria-label="Steer right">→</button>
+  <button id="jump">Jump ↑</button>
+</div>
+</body>
+</html>
